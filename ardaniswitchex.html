@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>Switch Version</title>
+</head>
+<body>
+
+<h3>this is the switch version of the program</h3>
+<button onclick="getGrade()">Enter Grade</button>
+
+<p id="result"></p>
+
+<script>
+function getGrade() {
+    let grade = prompt("Enter your grade (A, B, C, D, F):");
+
+    if (grade !== null) {
+        grade = grade.toUpperCase();
+    }
+
+    let message;
+
+    switch (grade) {
+        case "A":
+        case "B":
+            message = "Excellent";
+            break;
+        case "C":
+            message = "You passed";
+            break;
+        case "D":
+            message = "Needs improvement";
+            break;
+        case "F":
+            message = "Failed";
+            break;
+        default:
+            message = "Please input a valid grade.";
+    }
+
+    document.getElementById("result").textContent = message;
+}
+</script>
+
+</body>
+</html>
